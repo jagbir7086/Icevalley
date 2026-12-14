@@ -12,7 +12,7 @@ body {
 nav {
   height: 10vh;
   width: 100vw;
-  background-color: #a8679f;
+  background-color: grey;
   color: white;
   padding: 10px;
   display: flex;
@@ -50,6 +50,8 @@ nav {
   font-size: 20px;
   font-weight: 100;
   margin-left: 10px;
+  color: white;
+  text-decoration: underline;;
 }
 .buttons {
   height: 100%;
@@ -74,7 +76,7 @@ header {
 body {
   margin: 0;
   overflow: hidden;
-  background:#eeb2e6;
+  background:white;
 }
 
 .runner {
@@ -112,7 +114,7 @@ body {
 footer {
   height: 10vh;
   width: 100vw;
-  background-color: rgb(168, 103, 159);
+  background-color: grey;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -152,12 +154,12 @@ section {
   align-items: center;
   justify-content: center;
   margin-top: 10px;
-  background-color: #eeb2e6;
+  background-color: white;
 }
 .hero1 {
   height: 140vh;
   width: 100vw;
-  background-color: #eeb2e6;
+  background-color: white;
   padding-top: 20px;
   display: flex;
   flex-direction: column;
@@ -167,7 +169,7 @@ section {
 .name-box1 {
   height: 10vh;
   width: 40vw;
-  background-color: rgba(211, 37, 37, 0.626);
+  background-color: white;
   border-radius: 30px;
   display: flex;
   align-items: center;
@@ -180,7 +182,8 @@ section {
 .box1 {
   height: 140vh;
   width: 100vw;
-  background-color: #eeb2e6;
+  background-color: white;
+  border-color: black;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(2, 1fr);
@@ -198,8 +201,8 @@ section {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow:1px 1px 1px 1px black;
 }
 .img1 {
   height: 70%;
@@ -231,14 +234,14 @@ section {
 button {
   height: 25px;
   width: 100px;
-  background-color: #833b79;
+  background-color: grey;
   border-radius: 10px;
 }
 .dabba2 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow:1px 1px 1px 1px black;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -281,8 +284,8 @@ button {
 .dabba3 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow:1px 1px 1px 1px black;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -325,8 +328,8 @@ button {
 .dabba4 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow:1px 1px 1px 1px black;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -369,8 +372,9 @@ button {
 .dabba5 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px black;
+  
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -403,6 +407,7 @@ button {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  
 }
 button {
   height: 25px;
@@ -413,8 +418,8 @@ button {
 .dabba6 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px black;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -457,8 +462,8 @@ button {
 .dabba7 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px black;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -501,8 +506,8 @@ button {
 .dabba8 {
   height: 60vh;
   width: 20vw;
-  background-color: #65086575;
-  box-shadow: 2px 2px 2px 2px white;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px black;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -539,13 +544,15 @@ button {
 button {
   height: 25px;
   width: 100px;
-  background-color: rgba(3, 53, 3, 0.894);
+  background-color: grey;
   border-radius: 10px;
+  color: white;
 }
 .hero2 {
   height: 140vh;
   width: 100vw;
-  background-color: #eb27ebce;
+  background-color: white;
+  border-color: 1px 1px 1px 1 px black;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -554,7 +561,8 @@ button {
 .name-box2 {
   height: 10vh;
   width: 40vw;
-  background-color: rgba(211, 37, 37, 0.626);
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px black;
   border-radius: 30px;
   display: flex;
   align-items: center;
@@ -562,12 +570,12 @@ button {
 }
 .name-box2 h2 {
   font-size: medium;
-  color: white;
+  color: black;
 }
 .box2 {
   height: 140vh;
   width: 100vw;
-  background-color: #eeb2e6;
+  background-color: white;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(2, 1fr);

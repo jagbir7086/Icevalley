@@ -66,6 +66,12 @@ router.get("/signup_successfully", (req, res) => {
   res.render("signup_successfully");
 });
 
+// Static page routes
+router.get("/products", (req, res) => res.render("products"));
+router.get("/contact", (req, res) => res.render("contact"));
+router.get("/aboutus", (req, res) => res.render("aboutus"));
+
+
 // ✅ GET after_login page
 router.get("/after_login", (req, res) => {
   res.render("after_login");

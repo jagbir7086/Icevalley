@@ -64,6 +64,110 @@ nav {
   font-size: medium;
   font-family: sans-serif;
 }
+header {
+  height: 10vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background:#eeb2e6;
+}
+nav {
+  height: 10vh;
+  width: 100vw;
+  background-color: rgb(168, 103, 159);
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nav1 {
+  height: 100%;
+  width: 35%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.nav1 i {
+  font-size: 2rem;
+  margin-left: 20px;
+  color: red;
+}
+.nav1 h1 {
+  font-weight: 100px;
+  margin-left: 10px;
+  font-size: 1.5rem;
+  color: white;
+}
+.nav3 {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: 20px;
+}
+.nav3 ul{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 30px;
+}
+.nav3 h3 {
+  font-size: 20px;
+  font-weight: 100;
+  margin-left: 10px;
+}
+.buttons {
+  height: 100%;
+  width: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.buttons a {
+  font-size: medium;
+  font-family: sans-serif;
+}
+.runner {
+  display: flex;
+  width: calc(200px * 20);
+  animation: scroll 10s linear infinite;
+  margin-top: 10px;
+  gap: 10px;
+  border-radius: 10px;
+}
+@keyframes moveReel {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.runner img {
+  width: 120px;
+  height: 180px;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+.wrapper {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  background-color: transparent;
+  gap: 20px;
+  animation: moveReel 5s linear infinite;
+}
 footer {
   height: 10vh;
   width: 100vw;
@@ -99,33 +203,131 @@ footer {
   align-items: center;
   justify-content: flex-end;
 }
-header {
-  height: 10vh;
+section{
+  height: 80vh;
   width: 100vw;
   display: flex;
-  flex-direction: column;
   justify-content: center;
+}
+.left{
+  height: 100%;
+  width: 50%;
+  display: flex;
   align-items: center;
+  justify-content: center;
 }
-section{
-    height: 70vh;
-    width: 100vw;
-    background-color: green;
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-}
+.box1{
+  height: 95%;
+  width: 90%;
+  background-color: rgb(246, 213, 213);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+} 
 .part1{
-    height: 80%;
-    width: 45%;
-    background-color: yellow;
-    border-radius: 10px;
-    box-shadow: 2px 2px 2px 2px white;
+  height: 30%;
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.part1 .text{
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+}
+.part1 img{
+  height:60px;
+  width: 60px;
+  border-radius: 50px;
 }
 .part2{
-    height: 80%;
-    width: 45%;
-    background-color: yellow;
-    border-radius: 10px;
-    box-shadow: 2px 2px 2px 2px white;
+  height: 50%;
+  width: 100%;
+}
+.part3{
+  height: 20%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.part3 button{
+  height: 30px;
+  width: 100px;
+  border-radius: 5px;
+  border: none;
+  background-color: orange;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 20px;
+}
+.right{
+  height: 100%;
+  width: 50%;
+  background-color: blue; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.part2{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.part2_1{
+  height: 30px;
+  width: 300px;
+  display: flex;
+  margin-bottom: 20px;
+}
+.part2_2{
+  height: 30px;
+  width: 300px;
+  display: flex;
+  margin-bottom: 20px;
+}
+.part2_3{
+  height: 30px;
+  width: 300px;
+  display: flex;
+  margin-bottom: 20px;
+}
+.part2_4{
+  height: 30px;
+  width: 300px;
+  display: flex;
+  margin-bottom: 20px;
+}
+.part2_5{
+  height: 30px;
+  width: 300px;
+  display: flex;
+  margin-bottom: 20px;
+}
+.part2 label{
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px;
+}
+.part2 input{
+  height: 30px;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  padding: 5px;
+  margin: 10px;
 }

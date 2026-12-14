@@ -32,6 +32,9 @@ app.use(express.static(path.join(__dirname, "public")));
 // ✅ Uploads folder serve karna (images accessible honge browser me)
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
+const pagesRouter = require("./routes/pages");
+app.use("/", pagesRouter);
+
 app.use(
   session({
     secret: "LoveYouBaby", // 🔑 change this to a strong secret

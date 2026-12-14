@@ -2,19 +2,85 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../stylesheets/profile.css">
 </head>
 <body>
-    <h1>Welcome <%= user.name %>
-    </h1>
-    <p>Email: <%= user.email %>
-    </p>
-
-    <% if (user.profilepic) { %>
-        <img src="/upload/<%= user.profilepic %>" alt="Profile Picture"
-            style="height:150px;width:150px;border-radius:50%;">
-        <% } else { %>
-            <p>No profile picture uploaded.</p>
-            <% } %>
+    <nav>
+        <div class="nav1">
+            <img src="../images/logo.png" alt="Logo">
+            <h1>Velvet & Vines</h1>
+        </div>
+        <div class="nav3">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/products">Products</a></li>
+                <li><a href="/Contacts">Contacts</a></li>
+                <li><a href="/About">About</a></li>
+            </ul>
+        </div>
+        <div class="buttons">
+            <a href="after_login">Home</a>
+            <a href="/signup">LogOut</a>
+        </div>
+    </nav>
+    <section>
+        <div class="left">
+            <div class="box1">
+                <div class="part1">
+                    <div class="picture">
+                        <img src="../images/butter-salted.jpeg" alt="">
+                        
+                    </div>
+                    <div class="text">
+                        <h1>Welcome Jagbir Singh</h1>
+                    </div>
+                </div>
+                <div class="part2">
+                    <div class="part2_1">
+                        <label for="text">Name</label>
+                        <input type="text">
+                    </div>
+                    <div class="part2_2">
+                        <label for="number">D.O.B</label>
+                        <input type="text">
+                    </div>
+                    <div class="part2_3">
+                        <label for="text">Profession</label>
+                        <input type="text">
+                    </div>
+                    <div class="part2_4">
+                        <label for="text">City</label>
+                        <input type="text">
+                    </div>
+                    <div class="part2_5">
+                        <label for="text">Adress</label>
+                        <input type="text">
+                    </div>  
+                </div>
+                <div class="part3">
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="box3"></div>
+            <div class="box4"></div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer1">
+            <h3>mail@valvet&vines.org</h3>
+        </div>
+        <div class="footer2">
+            <img src="../images/logo.png" alt="Logo">
+            <h3>Jagbir Singh</h3>
+        </div>
+        <div class="footer3">
+            <h3>®2025</h3>
+        </div>
+    </footer>
 </body>
 </html>
